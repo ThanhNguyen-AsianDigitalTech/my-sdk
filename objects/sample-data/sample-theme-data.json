@@ -1,0 +1,678 @@
+[
+  {
+    "name": "forest",
+    "colors": [
+      {
+        "term": "primary",
+        "lightThemeColor": "#226C63",
+        "darkThemeColor": "#226C63"
+      },
+      {
+        "term": "onPrimary",
+        "lightThemeColor": "#FFFFFF",
+        "darkThemeColor": "#FFFFFF"
+      },
+      {
+        "term": "primaryFixed",
+        "lightThemeColor": "#000000",
+        "darkThemeColor": "#000000"
+      },
+      {
+        "term": "onPrimaryFixedVariant",
+        "lightThemeColor": "#F5F5F5",
+        "darkThemeColor": "#F5F5F5"
+      },
+      {
+        "term": "secondary",
+        "lightThemeColor": "#858585",
+        "darkThemeColor": "#858585"
+      },
+      {
+        "term": "onSecondary",
+        "lightThemeColor": "#C4C4C4",
+        "darkThemeColor": "#C4C4C4"
+      },
+      {
+        "term": "secondaryFixed",
+        "lightThemeColor": "#FCFCFC",
+        "darkThemeColor": "#FCFCFC"
+      },
+      {
+        "term": "onSecondaryFixedVariant",
+        "lightThemeColor": "#00BA88",
+        "darkThemeColor": "#00BA88"
+      },
+      {
+        "term": "Tertiary",
+        "lightThemeColor": "#CCCCCC",
+        "darkThemeColor": "#CCCCCC"
+      },
+      {
+        "term": "onTertiary",
+        "lightThemeColor": "#999999",
+        "darkThemeColor": "#999999"
+      },
+      {
+        "term": "tertiaryFixed",
+        "lightThemeColor": "#010101",
+        "darkThemeColor": "#010101"
+      },
+      {
+        "term": "onTertiaryFixedVariant",
+        "lightThemeColor": "#1A1A1A",
+        "darkThemeColor": "#1A1A1A"
+      },
+      {
+        "term": "Error",
+        "lightThemeColor": "#FF0000",
+        "darkThemeColor": "#FF0000"
+      },
+      {
+        "term": "onError",
+        "lightThemeColor": "#D32F2F",
+        "darkThemeColor": "#D32F2F"
+      },
+      {
+        "term": "errorContainer",
+        "lightThemeColor": "#226C63",
+        "darkThemeColor": "#226C63"
+      },
+      {
+        "term": "outline",
+        "lightThemeColor": "#4F4F4F",
+        "darkThemeColor": "#4F4F4F"
+      },
+      {
+        "term": "background",
+        "lightThemeColor": "#E7F0D2",
+        "darkThemeColor": "#E7F0D2"
+      },
+      {
+        "term": "surface",
+        "lightThemeColor": "#343434",
+        "darkThemeColor": "#343434"
+      },
+      {
+        "term": "onSurface",
+        "lightThemeColor": "#666666",
+        "darkThemeColor": "#666666"
+      },
+      {
+        "term": "surfaceVariant",
+        "lightThemeColor": "#FAF9F5",
+        "darkThemeColor": "#FAF9F5"
+      },
+      {
+        "term": "accent1",
+        "lightThemeColor": "transparent",
+        "darkThemeColor": "transparent"
+      },
+      {
+        "term": "accent2",
+        "lightThemeColor": "#F8D082",
+        "darkThemeColor": "#F8D082"
+      },
+      {
+        "term": "accent3",
+        "lightThemeColor": "#E2DFD0",
+        "darkThemeColor": "#E2DFD0"
+      },
+      {
+        "term": "accent4",
+        "lightThemeColor": "#E1ACAC",
+        "darkThemeColor": "#E1ACAC"
+      },
+      {
+        "term": "accent5",
+        "lightThemeColor": "#BACD92",
+        "darkThemeColor": "#BACD92"
+      }
+    ],
+    "typography": {
+      "primaryFont": "Outfit",
+      "secondaryFont": "Robotto",
+      "textStyles": [
+        {
+          "name": "LargerText",
+          "description": "Lorem Ipsum",
+          "fontSize": 64,
+          "letterSpacing": 0,
+          "italic": false,
+          "underline": false,
+          "fontWeight": "Normal",
+          "color": "primaryText",
+          "fontFamily": "primaryFont"
+        },
+        {
+          "name": "MediumText",
+          "description": "Lorem Ipsum",
+          "fontSize": 44,
+          "letterSpacing": 0,
+          "italic": false,
+          "underline": false,
+          "fontWeight": "Normal",
+          "color": "primaryText",
+          "fontFamily": "primaryFont"
+        },
+        {
+          "name": "TitleLarge",
+          "description": "Lorem Ipsum",
+          "fontSize": 16,
+          "letterSpacing": 0,
+          "italic": false,
+          "underline": false,
+          "fontWeight": "medium",
+          "color": "primaryText",
+          "fontFamily": "primaryFont"
+        }
+      ]
+    }
+  },
+  {
+    "name": "colorful",
+    "colors": [
+      {
+        "term": "primary",
+        "lightThemeColor": "#FF6F61",
+        "darkThemeColor": "#FF6F61"
+      },
+      {
+        "term": "onPrimary",
+        "lightThemeColor": "#F4F1DE",
+        "darkThemeColor": "#F4F1DE"
+      },
+      {
+        "term": "primaryFixed",
+        "lightThemeColor": "#2B2D42",
+        "darkThemeColor": "#2B2D42"
+      },
+      {
+        "term": "onPrimaryFixedVariant",
+        "lightThemeColor": "#F4F1DE",
+        "darkThemeColor": "#F4F1DE"
+      },
+      {
+        "term": "secondary",
+        "lightThemeColor": "#6A6A6A",
+        "darkThemeColor": "#6A6A6A"
+      },
+      {
+        "term": "onSecondary",
+        "lightThemeColor": "#A5A58D",
+        "darkThemeColor": "#A5A58D"
+      },
+      {
+        "term": "secondaryFixed",
+        "lightThemeColor": "#F4F1DE",
+        "darkThemeColor": "#F4F1DE"
+      },
+      {
+        "term": "onSecondaryFixedVariant",
+        "lightThemeColor": "#FF6F61",
+        "darkThemeColor": "#FF6F61"
+      },
+      {
+        "term": "Tertiary",
+        "lightThemeColor": "#A5A58D",
+        "darkThemeColor": "#A5A58D"
+      },
+      {
+        "term": "onTertiary",
+        "lightThemeColor": "#BEB7A4",
+        "darkThemeColor": "#BEB7A4"
+      },
+      {
+        "term": "tertiaryFixed",
+        "lightThemeColor": "#1C1C1C",
+        "darkThemeColor": "#1C1C1C"
+      },
+      {
+        "term": "onTertiaryFixedVariant",
+        "lightThemeColor": "#2B2D42",
+        "darkThemeColor": "#2B2D42"
+      },
+      {
+        "term": "Error",
+        "lightThemeColor": "#D90429",
+        "darkThemeColor": "#D90429"
+      },
+      {
+        "term": "onError",
+        "lightThemeColor": "#D90429",
+        "darkThemeColor": "#D90429"
+      },
+      {
+        "term": "errorContainer",
+        "lightThemeColor": "#D90429",
+        "darkThemeColor": "#D90429"
+      },
+      {
+        "term": "outline",
+        "lightThemeColor": "#2B2D42",
+        "darkThemeColor": "#2B2D42"
+      },
+      {
+        "term": "background",
+        "lightThemeColor": "#EADAD7",
+        "darkThemeColor": "#EADAD7"
+      },
+      {
+        "term": "surface",
+        "lightThemeColor": "#373737",
+        "darkThemeColor": "#373737"
+      },
+      {
+        "term": "onSurface",
+        "lightThemeColor": "#6A6A6A",
+        "darkThemeColor": "#6A6A6A"
+      },
+      {
+        "term": "surfaceVariant",
+        "lightThemeColor": "#F4F1DE",
+        "darkThemeColor": "#F4F1DE"
+      },
+      {
+        "term": "accent1",
+        "lightThemeColor": "transparent",
+        "darkThemeColor": "transparent"
+      },
+      {
+        "term": "accent2",
+        "lightThemeColor": "#00B4D8",
+        "darkThemeColor": "#00B4D8"
+      },
+      {
+        "term": "accent3",
+        "lightThemeColor": "#E2DFD0",
+        "darkThemeColor": "#E2DFD0"
+      },
+      {
+        "term": "accent4",
+        "lightThemeColor": "#E1ACAC",
+        "darkThemeColor": "#E1ACAC"
+      },
+      {
+        "term": "accent5",
+        "lightThemeColor": "#BACD92",
+        "darkThemeColor": "#BACD92"
+      }
+    ],
+    "typography": {
+      "primaryFont": "Outfit",
+      "secondaryFont": "Robotto",
+      "textStyles": [
+        {
+          "name": "LargerText",
+          "description": "Lorem Ipsum",
+          "fontSize": 64,
+          "letterSpacing": 0,
+          "italic": false,
+          "underline": false,
+          "fontWeight": "Normal",
+          "color": "primaryText",
+          "fontFamily": "primaryFont"
+        },
+        {
+          "name": "MediumText",
+          "description": "Lorem Ipsum",
+          "fontSize": 44,
+          "letterSpacing": 0,
+          "italic": false,
+          "underline": false,
+          "fontWeight": "Normal",
+          "color": "primaryText",
+          "fontFamily": "primaryFont"
+        },
+        {
+          "name": "TitleLarge",
+          "description": "Lorem Ipsum",
+          "fontSize": 16,
+          "letterSpacing": 0,
+          "italic": false,
+          "underline": false,
+          "fontWeight": "medium",
+          "color": "primaryText",
+          "fontFamily": "primaryFont"
+        }
+      ]
+    }
+  },
+  {
+    "name": "ocean",
+    "colors": [
+      {
+        "term": "primary",
+        "lightThemeColor": "#008080",
+        "darkThemeColor": "#008080"
+      },
+      {
+        "term": "onPrimary",
+        "lightThemeColor": "#FFFFFF",
+        "darkThemeColor": "#FFFFFF"
+      },
+      {
+        "term": "primaryFixed",
+        "lightThemeColor": "#000000",
+        "darkThemeColor": "#000000"
+      },
+      {
+        "term": "onPrimaryFixedVariant",
+        "lightThemeColor": "#F0F8FF",
+        "darkThemeColor": "#F0F8FF"
+      },
+      {
+        "term": "secondary",
+        "lightThemeColor": "#87CEFA",
+        "darkThemeColor": "#87CEFA"
+      },
+      {
+        "term": "onSecondary",
+        "lightThemeColor": "#87CEEB",
+        "darkThemeColor": "#87CEEB"
+      },
+      {
+        "term": "secondaryFixed",
+        "lightThemeColor": "#F0FFFF",
+        "darkThemeColor": "#F0FFFF"
+      },
+      {
+        "term": "onSecondaryFixedVariant",
+        "lightThemeColor": "#008080",
+        "darkThemeColor": "#008080"
+      },
+      {
+        "term": "Tertiary",
+        "lightThemeColor": "#5F9EA0",
+        "darkThemeColor": "#5F9EA0"
+      },
+      {
+        "term": "onTertiary",
+        "lightThemeColor": "#4682B4",
+        "darkThemeColor": "#4682B4"
+      },
+      {
+        "term": "tertiaryFixed",
+        "lightThemeColor": "#00008B",
+        "darkThemeColor": "#00008B"
+      },
+      {
+        "term": "onTertiaryFixedVariant",
+        "lightThemeColor": "#1E90FF",
+        "darkThemeColor": "#1E90FF"
+      },
+      {
+        "term": "Error",
+        "lightThemeColor": "#FF4500",
+        "darkThemeColor": "#FF4500"
+      },
+      {
+        "term": "onError",
+        "lightThemeColor": "#FF4500",
+        "darkThemeColor": "#FF4500"
+      },
+      {
+        "term": "errorContainer",
+        "lightThemeColor": "#FF4500",
+        "darkThemeColor": "#FF4500"
+      },
+      {
+        "term": "outline",
+        "lightThemeColor": "#4682B4",
+        "darkThemeColor": "#4682B4"
+      },
+      {
+        "term": "background",
+        "lightThemeColor": "#ffffff",
+        "darkThemeColor": "#ffffff"
+      },
+      {
+        "term": "surface",
+        "lightThemeColor": "#4169E1",
+        "darkThemeColor": "#4169E1"
+      },
+      {
+        "term": "onSurface",
+        "lightThemeColor": "#6495ED",
+        "darkThemeColor": "#6495ED"
+      },
+      {
+        "term": "surfaceVariant",
+        "lightThemeColor": "#F0FFFF",
+        "darkThemeColor": "#F0FFFF"
+      },
+      {
+        "term": "accent1",
+        "lightThemeColor": "transparent",
+        "darkThemeColor": "transparent"
+      },
+      {
+        "term": "accent2",
+        "lightThemeColor": "#B0C4DE",
+        "darkThemeColor": "#B0C4DE"
+      },
+      {
+        "term": "accent3",
+        "lightThemeColor": "#8A2BE2",
+        "darkThemeColor": "#8A2BE2"
+      },
+      {
+        "term": "accent4",
+        "lightThemeColor": "#00CED1",
+        "darkThemeColor": "#00CED1"
+      },
+      {
+        "term": "accent5",
+        "lightThemeColor": "#00BFFF",
+        "darkThemeColor": "#00BFFF"
+      }
+    ],
+    "typography": {
+      "primaryFont": "Outfit",
+      "secondaryFont": "Robotto",
+      "textStyles": [
+        {
+          "name": "LargerText",
+          "description": "Lorem Ipsum",
+          "fontSize": 64,
+          "letterSpacing": 0,
+          "italic": false,
+          "underline": false,
+          "fontWeight": "Normal",
+          "color": "primaryText",
+          "fontFamily": "primaryFont"
+        },
+        {
+          "name": "MediumText",
+          "description": "Lorem Ipsum",
+          "fontSize": 44,
+          "letterSpacing": 0,
+          "italic": false,
+          "underline": false,
+          "fontWeight": "Normal",
+          "color": "primaryText",
+          "fontFamily": "primaryFont"
+        },
+        {
+          "name": "TitleLarge",
+          "description": "Lorem Ipsum",
+          "fontSize": 16,
+          "letterSpacing": 0,
+          "italic": false,
+          "underline": false,
+          "fontWeight": "medium",
+          "color": "primaryText",
+          "fontFamily": "primaryFont"
+        }
+      ]
+    }
+  },
+  {
+    "name": "e6App",
+    "colors": [
+      {
+        "term": "primary",
+        "lightThemeColor": "#E4B700",
+        "darkThemeColor": "#E4B700"
+      },
+      {
+        "term": "onPrimary",
+        "lightThemeColor": "#FFFFFF",
+        "darkThemeColor": "#FFFFFF"
+      },
+      {
+        "term": "primaryFixed",
+        "lightThemeColor": "#000000",
+        "darkThemeColor": "#000000"
+      },
+      {
+        "term": "onPrimaryFixedVariant",
+        "lightThemeColor": "#F5F5F5",
+        "darkThemeColor": "#F5F5F5"
+      },
+      {
+        "term": "secondary",
+        "lightThemeColor": "#858585",
+        "darkThemeColor": "#858585"
+      },
+      {
+        "term": "onSecondary",
+        "lightThemeColor": "#CCCCCC",
+        "darkThemeColor": "#CCCCCC"
+      },
+      {
+        "term": "secondaryFixed",
+        "lightThemeColor": "#FCFCFC",
+        "darkThemeColor": "#FCFCFC"
+      },
+      {
+        "term": "onSecondaryFixedVariant",
+        "lightThemeColor": "#00B0FF",
+        "darkThemeColor": "#00B0FF"
+      },
+      {
+        "term": "Tertiary",
+        "lightThemeColor": "#CCCCCC",
+        "darkThemeColor": "#CCCCCC"
+      },
+      {
+        "term": "onTertiary",
+        "lightThemeColor": "#999999",
+        "darkThemeColor": "#999999"
+      },
+      {
+        "term": "tertiaryFixed",
+        "lightThemeColor": "#010101",
+        "darkThemeColor": "#010101"
+      },
+      {
+        "term": "onTertiaryFixedVariant",
+        "lightThemeColor": "#1A1A1A",
+        "darkThemeColor": "#1A1A1A"
+      },
+      {
+        "term": "Error",
+        "lightThemeColor": "#FF0000",
+        "darkThemeColor": "#FF0000"
+      },
+      {
+        "term": "onError",
+        "lightThemeColor": "#D32F2F",
+        "darkThemeColor": "#D32F2F"
+      },
+      {
+        "term": "errorContainer",
+        "lightThemeColor": "#FF0000",
+        "darkThemeColor": "#FF0000"
+      },
+      {
+        "term": "outline",
+        "lightThemeColor": "#4F4F4F",
+        "darkThemeColor": "#4F4F4F"
+      },
+      {
+        "term": "background",
+        "lightThemeColor": "#f3f3f3",
+        "darkThemeColor": "#f3f3f3"
+      },
+      {
+        "term": "surface",
+        "lightThemeColor": "#343434",
+        "darkThemeColor": "#343434"
+      },
+      {
+        "term": "onSurface",
+        "lightThemeColor": "#666666",
+        "darkThemeColor": "#666666"
+      },
+      {
+        "term": "surfaceVariant",
+        "lightThemeColor": "#FAF9F5",
+        "darkThemeColor": "#FAF9F5"
+      },
+      {
+        "term": "accent1",
+        "lightThemeColor": "transparent",
+        "darkThemeColor": "transparent"
+      },
+      {
+        "term": "accent2",
+        "lightThemeColor": "#00BA88",
+        "darkThemeColor": "#00BA88"
+      },
+      {
+        "term": "accent3",
+        "lightThemeColor": "transparent",
+        "darkThemeColor": "transparent"
+      },
+      {
+        "term": "accent4",
+        "lightThemeColor": "#696969",
+        "darkThemeColor": "#696969"
+      },
+      {
+        "term": "accent5",
+        "lightThemeColor": "#e1e1e1",
+        "darkThemeColor": "#e1e1e1"
+      }
+    ],
+    "typography": {
+      "primaryFont": "Outfit",
+      "secondaryFont": "Robotto",
+      "textStyles": [
+        {
+          "name": "LargerText",
+          "description": "Lorem Ipsum",
+          "fontSize": 64,
+          "letterSpacing": 0,
+          "italic": false,
+          "underline": false,
+          "fontWeight": "Normal",
+          "color": "primaryText",
+          "fontFamily": "primaryFont"
+        },
+        {
+          "name": "MediumText",
+          "description": "Lorem Ipsum",
+          "fontSize": 44,
+          "letterSpacing": 0,
+          "italic": false,
+          "underline": false,
+          "fontWeight": "Normal",
+          "color": "primaryText",
+          "fontFamily": "primaryFont"
+        },
+        {
+          "name": "TitleLarge",
+          "description": "Lorem Ipsum",
+          "fontSize": 16,
+          "letterSpacing": 0,
+          "italic": false,
+          "underline": false,
+          "fontWeight": "medium",
+          "color": "primaryText",
+          "fontFamily": "primaryFont"
+        }
+      ]
+    }
+  }
+]

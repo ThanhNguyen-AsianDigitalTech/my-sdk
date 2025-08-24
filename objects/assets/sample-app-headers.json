@@ -1,0 +1,144 @@
+{
+    "appHeaders": [
+        {
+            "id": "62326002-c91d-4495-9dde-87fabdd96048",
+            "isDefault": false,
+            "properties": [
+                {
+                    "id": "8d5fcf05-4fa1-4301-a635-4fea72003777",
+                    "name": "backgroundColor",
+                    "type": "string",
+                    "value": {
+                        "value": "white"
+                    },
+                    "isStyleProp": true,
+                    "stylePropName": "styles"
+                },
+                {
+                    "id": "04b9fb38-1639-4cd4-bd75-64fea81e0edf",
+                    "name": "height",
+                    "type": "number",
+                    "value": {
+                        "value": 60
+                    },
+                    "isStyleProp": true,
+                    "stylePropName": "styles"
+                },
+                {
+                    "id": "3b51b40d-aa16-4eed-94c6-a59253a4947f",
+                    "name": "paddingLeft",
+                    "type": "any",
+                    "value": {
+                        "value": 8
+                    },
+                    "isStyleProp": true,
+                    "stylePropName": "styles"
+                },
+                {
+                    "id": "b399b0a6-a658-4c7a-94b2-6003d650dc92",
+                    "name": "paddingRight",
+                    "type": "any",
+                    "value": {
+                        "value": 8
+                    },
+                    "isStyleProp": true,
+                    "stylePropName": "styles"
+                }
+            ],
+            "backButton": {
+                "isEnabled": true,
+                "icon": "arrow-left",
+                "color": "black",
+                "size": 24
+            },
+            "actions": [],
+            "template": "header-with-back-button",
+            "headerTitle": {
+                "title": "",
+                "properties": [
+                    {
+                        "id": "30819073-c050-4b2f-8b7b-d58c4cf7775d",
+                        "name": "typography",
+                        "type": "typography",
+                        "value": {
+                            "value": "TitleMedium"
+                        },
+                        "isStyleProp": true,
+                        "stylePropName": "textStyles"
+                    },
+                    {
+                        "id": "30819073-c050-4b2f-8b7b-d58c4cf7775d",
+                        "name": "fontSize",
+                        "type": "number",
+                        "value": {
+                            "value": null
+                        },
+                        "isStyleProp": true,
+                        "stylePropName": "textStyles"
+                    },
+                    {
+                        "id": "b8b595b7-51b0-4e95-809c-59a7453eec24",
+                        "name": "color",
+                        "type": "string",
+                        "value": {
+                            "value": null
+                        },
+                        "isStyleProp": true,
+                        "stylePropName": "textStyles"
+                    },
+                    {
+                        "id": "30eab0e6-d8ae-44aa-8ff8-79729e0bc7c2",
+                        "name": "fontFamily",
+                        "type": "string",
+                        "value": {
+                            "value": null
+                        },
+                        "isStyleProp": true,
+                        "stylePropName": "textStyles"
+                    },
+                    {
+                        "id": "05a43934-00ba-422c-b006-7ce296a405df",
+                        "name": "fontWeight",
+                        "type": "string",
+                        "value": {
+                            "value": null
+                        },
+                        "isStyleProp": true,
+                        "stylePropName": "textStyles"
+                    },
+                    {
+                        "id": "7c2fd1a0-7fca-4a6c-869b-1f896e54c5b1",
+                        "name": "letterSpacing",
+                        "type": "number",
+                        "value": {
+                            "value": null
+                        },
+                        "isStyleProp": true,
+                        "stylePropName": "textStyles"
+                    },
+                    {
+                        "id": "63e4dc4e-08bb-45ef-abf2-d20e34308d72",
+                        "name": "fontStyle",
+                        "type": "string",
+                        "value": {
+                            "value": null
+                        },
+                        "isStyleProp": true,
+                        "stylePropName": "textStyles"
+                    },
+                    {
+                        "id": "3cf5f955-b3a0-4bc0-9cbf-a3e9acf845a4",
+                        "name": "textDecorationLine",
+                        "type": "string",
+                        "value": {
+                            "value": null
+                        },
+                        "isStyleProp": true,
+                        "stylePropName": "textStyles"
+                    }
+                ]
+            }
+        }
+    ],
+    "includeAppHeader": false
+}

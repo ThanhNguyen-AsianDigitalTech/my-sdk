@@ -1,0 +1,214 @@
+{
+  "data": {
+    "id": "b233fda0-f025-4839-95ce-e5cb7bd9ba59",
+    "name": "System Libraries",
+    "categories": ["System"],
+    "widgets": [
+      {
+        "id": "bbab8e93-2748-47d5-a700-59b2cb94f63c",
+        "category": "Layout",
+        "dataType": null,
+        "type": "ASRow",
+        "isUserWidget": false,
+        "isSystemWidget": false,
+        "icon": null,
+        "wrapper": null,
+        "order": 0,
+        "properties": [
+          {
+            "id": "4ef0db84-e72b-4c63-8b9f-41565d9ea723",
+            "type": "valueList",
+            "name": "alignItems",
+            "value": null,
+            "isStyleProp": false,
+            "styleProp": null,
+            "propertyParameterMapping": null,
+            "valueList": [
+              "stretch",
+              "flex-start",
+              "flex-end",
+              "center",
+              "baseline"
+            ],
+            "category": "alignment"
+          },
+          {
+            "id": "fcfc035e-5aef-4926-a2ad-ce13e3323eb2",
+            "type": "valueList",
+            "name": "flexDirection",
+            "value": null,
+            "isStyleProp": true,
+            "styleProp": "styles",
+            "propertyParameterMapping": null,
+            "valueList": ["row", "row-reverse", "column", "column-reverse"],
+            "category": "layout"
+          }
+        ],
+        "events": [],
+        "validationRules": []
+      },
+      {
+        "id": "a71f5e73-4862-4dc2-8331-5226d6617016",
+        "category": "Layout",
+        "dataType": null,
+        "type": "ASContainer",
+        "isUserWidget": false,
+        "isSystemWidget": null,
+        "icon": null,
+        "wrapper": null,
+        "order": null,
+        "properties": [
+          {
+            "id": "d0281ada-a221-48cf-a6b3-d99e6859f351",
+            "type": "number",
+            "name": "paddingHorizontal",
+            "value": 30,
+            "isStyleProp": true,
+            "styleProp": "styles",
+            "propertyParameterMapping": {},
+            "valueList": [],
+            "category": null
+          },
+          {
+            "id": "924a7735-e6b8-4a38-b6fa-961ab4ad1cd6",
+            "type": "number",
+            "name": "opacity",
+            "value": null,
+            "isStyleProp": true,
+            "styleProp": "scrollViewContentContainerStyle",
+            "propertyParameterMapping": {},
+            "valueList": [],
+            "category": null
+          },
+          {
+            "id": "8685f064-844c-4ed5-8de6-4556fc38427c",
+            "type": "number",
+            "name": "opacity",
+            "value": null,
+            "isStyleProp": true,
+            "styleProp": "styles",
+            "propertyParameterMapping": {},
+            "valueList": [],
+            "category": null
+          },
+          {
+            "id": "73b3f335-cafb-42d7-a1bc-cdc8e0aff3c6",
+            "type": "number",
+            "name": "borderRadius",
+            "value": null,
+            "isStyleProp": true,
+            "styleProp": "scrollViewContentContainerStyle",
+            "propertyParameterMapping": {},
+            "valueList": [],
+            "category": null
+          },
+          {
+            "id": "791b52c9-b712-49bd-b7e8-6949fb6c1dc5",
+            "type": "widget",
+            "name": "backgroundColor",
+            "value": "#dff55d",
+            "isStyleProp": true,
+            "styleProp": "scrollViewContentContainerStyle",
+            "propertyParameterMapping": {},
+            "valueList": [],
+            "category": null
+          },
+          {
+            "id": "01d7dd3b-b6f0-4c55-9905-ab501b2915e2",
+            "type": "number",
+            "name": "borderRadius",
+            "value": null,
+            "isStyleProp": true,
+            "styleProp": "styles",
+            "propertyParameterMapping": {},
+            "valueList": [],
+            "category": null
+          },
+          {
+            "id": "1a65b6d5-12ea-4720-976d-af4c49da2d51",
+            "type": "widget",
+            "name": "backgroundColor",
+            "value": null,
+            "isStyleProp": true,
+            "styleProp": "styles",
+            "propertyParameterMapping": {},
+            "valueList": [],
+            "category": null
+          },
+          {
+            "id": "51e67d52-ad74-418f-b5d7-3ba37a516ca9",
+            "type": "boolean",
+            "name": "disabledSafeArea",
+            "value": false,
+            "isStyleProp": false,
+            "styleProp": null,
+            "propertyParameterMapping": {},
+            "valueList": [],
+            "category": null
+          },
+          {
+            "id": "1e373b98-a80c-44f1-a3d3-92983560f0f0",
+            "type": "boolean",
+            "name": "isScrollable",
+            "value": true,
+            "isStyleProp": false,
+            "styleProp": null,
+            "propertyParameterMapping": {},
+            "valueList": [],
+            "category": null
+          },
+          {
+            "id": "0383057d-19e8-40be-ad1a-a642d6720482",
+            "type": "number",
+            "name": "paddingVertical",
+            "value": 10,
+            "isStyleProp": true,
+            "styleProp": "styles",
+            "propertyParameterMapping": {},
+            "valueList": [],
+            "category": null
+          }
+        ],
+        "events": [],
+        "validationRules": []
+      },
+      {
+        "id": "987245ce-04d7-4134-a0bb-b68e0b019c9d",
+        "category": "Common",
+        "dataType": null,
+        "type": "ASText",
+        "isUserWidget": false,
+        "isSystemWidget": null,
+        "icon": null,
+        "wrapper": null,
+        "order": null,
+        "properties": [
+          {
+            "id": "bc71edfe-b219-4da8-be3e-31de14c26b70",
+            "type": "string",
+            "name": "label",
+            "value": "T & C",
+            "isStyleProp": false,
+            "styleProp": null,
+            "propertyParameterMapping": {},
+            "valueList": [],
+            "category": null
+          },
+          {
+            "id": "e656cbce-acd3-497f-a7f9-5168adda425a",
+            "type": "widget",
+            "name": "font",
+            "value": null,
+            "isStyleProp": true,
+            "styleProp": "styles",
+            "propertyParameterMapping": {},
+            "valueList": [],
+            "category": null
+          }
+        ],
+        "events": [],
+        "validationRules": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+import { ASConfigObject } from "../ASConfigObject";
+import { ASHistoryManager } from "../main/ASHistoryManager";
+import { ASAPIClient } from "./ASApiClient";
+import { ASThemeManager } from "../main/ASThemeManager";
+import { ASAppManager } from "../main/ASAppManager";
+import { ASStateTypes } from "../main/enums";
+import { ASAuthTypes } from "../main/types";
+declare class AppStudioSDKClient {
+    private static _instance;
+    private configurations;
+    private historyManager;
+    private themeManager;
+    private appManager;
+    private appState;
+    private unAuthCallbackFunc?;
+    private storageBaseUrl;
+    static getInstance: () => AppStudioSDKClient;
+    setConfigKey: (key: string, value: string) => void;
+    getConfigs: () => ASConfigObject;
+    setBaseUrl: (baseUrl: string) => void;
+    setAuthType: <T extends ASAuthTypes>(authType: T, value: T extends "ApiKey" ? string : T extends "Bearer" ? {
+        clientKey: string;
+        clientSecret: string;
+    } : any) => void;
+    setAuthorizationUrl: (url: string) => void;
+    getApiClient: () => Promise<typeof ASAPIClient>;
+    setToken: (token: string) => void;
+    getHistoryManager: () => ASHistoryManager;
+    setHistoryManager: (historyManager: ASHistoryManager) => void;
+    getThemeManager: () => ASThemeManager;
+    setThemeManager: (themeManager: ASThemeManager) => void;
+    getAppManager: () => ASAppManager;
+    setAppManager: (asApp: ASAppManager) => void;
+    setAppState: (state: ASStateTypes) => void;
+    getAppState: () => ASStateTypes;
+    setUnAuthorizeCb: (func: (param?: any) => Record<string, any>) => void;
+    getUnAuthorizedCb: () => ((param?: any) => Record<string, any>) | undefined;
+    connectGit: (provider: string, code: string) => Promise<any>;
+    getConnectionGit: () => Promise<any>;
+    setStorageBaseUrl: (baseUrl: string) => void;
+    getStorageBaseUrl: () => string;
+}
+export declare const AppStudioSDK: AppStudioSDKClient;
+export {};

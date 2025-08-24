@@ -1,0 +1,36 @@
+import { ASObject } from "../ASObject";
+import { ASObjectList } from "../ASObjectList";
+import { ASWidget } from "../ASWidget";
+import { ASTestSuiteStatus } from "../main/types";
+import { ASTestCaseReport } from "./ASTestCaseReport";
+import { ASTestData } from "./ASTestData";
+import { ASTestStep } from "./ASTestStep";
+export declare class ASTestCase extends ASObject {
+    private title;
+    private testData;
+    private widgetId;
+    private screenId;
+    private steps;
+    private testReport;
+    private displayTcId;
+    private type;
+    constructor();
+    setScreenId(id: string): void;
+    getScreenId(): string;
+    setType(type: string): void;
+    getType(): string;
+    getDisplayTcId: () => string;
+    setDisplayTcId(id: string): void;
+    setTitle: (title: string) => void;
+    getTitle: () => string;
+    addTestData: (name: string, type: string, value: string) => void;
+    getTestData: () => ASObjectList<ASTestData>;
+    setWidgetId: (widgetId: string) => void;
+    getWidgetId: () => string;
+    setTestReport: (status: ASTestSuiteStatus, error: string) => ASTestCaseReport;
+    getTestReport: () => ASTestCaseReport;
+    addStep: (step: ASTestStep) => void;
+    getSteps: () => ASObjectList<ASTestStep>;
+    static createTestCasesForWidget: (widget: ASWidget) => ASTestCase[];
+    private generateDisplayTCID;
+}

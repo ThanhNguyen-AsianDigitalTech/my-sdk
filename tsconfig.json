@@ -1,0 +1,25 @@
+{
+    "compilerOptions": {
+        "strictPropertyInitialization": false,
+        "target": "ES6",
+        "outDir": "./objects_build",
+        "declaration": true,
+        "lib": [
+            "es6",
+            "dom"
+        ],
+        "strict": true,
+        "jsx": "react",
+        "esModuleInterop": true,
+        "module": "commonJS",
+        "types": [ "node" ],
+        "skipLibCheck": true,
+        "resolveJsonModule": true,
+    },
+    "include": [
+        "objects", "global.d.ts"
+    ],
+    "exclude": [
+        "node_modules"
+    ]
+}

@@ -1,0 +1,30 @@
+import { ASEvent } from "./ASEvent";
+import { ASObject } from "./ASObject";
+import { ASEventHandlerTypes } from "./main/types";
+export declare class ASSplashScreen extends ASObject {
+    private timeOut;
+    private backgroundColor;
+    private appIconWidth;
+    private appIconHeight;
+    private appNameTextSize;
+    private appNameTextColor;
+    private appName;
+    private eventOnAppLoad;
+    constructor(splashScreen?: ASSplashScreen);
+    getTimeOut: () => number;
+    setTimeOut: (timeout: number) => void;
+    getBackgroundColor: () => string;
+    setBackgroundColor: (backgroundColor: string) => void;
+    getAppIconWidth: () => number;
+    setAppIconWidth: (iconWidth: number) => void;
+    getAppIconHeight: () => number;
+    setAppIconHeight: (iconHeight: number) => void;
+    getAppNameTextSize: () => number;
+    setAppNameTextSize: (size: number) => void;
+    getAppNameTextColor: () => string;
+    setAppNameTextColor: (color: string) => void;
+    getAppName: () => string;
+    setAppName: (appName: string) => void;
+    getEventOnAppLoad: () => ASEvent;
+    setEventOnAppLoad: (eventHandlerType: ASEventHandlerTypes, eventHandler: string) => void;
+}

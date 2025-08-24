@@ -1,0 +1,116 @@
+{
+    "id": "8654285b-5cc7-4b86-a53f-1afbb29d91c6",
+    "name": "minimalist",
+    "properties": [
+        {
+            "id": "e8927cef-242d-4fea-b144-9dac5e655804",
+            "name": "backgroundColor",
+            "type": "string",
+            "value": {
+                "value": "#FFF"
+            },
+            "isStyleProp": true,
+            "stylePropName": "tabBarStyle"
+        },
+        {
+            "id": "55b3b33f-2840-4b33-a224-ec5f92c7f7ce",
+            "name": "borderTopLeftRadius",
+            "type": "number",
+            "value": {
+                "value": null
+            },
+            "isStyleProp": true,
+            "stylePropName": "tabBarStyle"
+        },
+        {
+            "id": "06f6a051-ce32-4a32-b467-41e6f8891b43",
+            "name": "borderTopRightRadius",
+            "type": "number",
+            "value": {
+                "value": null
+            },
+            "isStyleProp": true,
+            "stylePropName": "tabBarStyle"
+        },
+        {
+            "id": "ea712976-5d43-4c1f-9520-744322789d9b",
+            "name": "borderBottomLeftRadius",
+            "type": "number",
+            "value": {
+                "value": null
+            },
+            "isStyleProp": true,
+            "stylePropName": "tabBarStyle"
+        },
+        {
+            "id": "7c770f9e-e25d-4936-a42d-e1f663a2280c",
+            "name": "borderBottomRightRadius",
+            "type": "number",
+            "value": {
+                "value": null
+            },
+            "isStyleProp": true,
+            "stylePropName": "tabBarStyle"
+        },
+        {
+            "id": "0812db69-5bd5-4ade-b7e1-434d5b52adb3",
+            "name": "marginLeft",
+            "type": "number",
+            "value": {
+                "value": null
+            },
+            "isStyleProp": true,
+            "stylePropName": "tabBarStyle"
+        },
+        {
+            "id": "8c92805e-0da7-49e2-a3e3-233dfd8977f9",
+            "name": "marginRight",
+            "type": "number",
+            "value": {
+                "value": null
+            },
+            "isStyleProp": true,
+            "stylePropName": "tabBarStyle"
+        },
+        {
+            "id": "87b38132-83c8-4f7f-a945-51a66eaf3aa1",
+            "name": "marginBottom",
+            "type": "number",
+            "value": {
+                "value": null
+            },
+            "isStyleProp": true,
+            "stylePropName": "tabBarStyle"
+        },
+        {
+            "id": "656788aa-0f25-4b36-9155-5da961fc85ee",
+            "name": "elevation",
+            "type": "number",
+            "value": {
+                "value": null
+            },
+            "isStyleProp": true,
+            "stylePropName": "tabBarStyle"
+        },
+        {
+            "id": "4395c75e-514e-4bd6-93e7-8fc0dd9f7fe2",
+            "name": "activeColor",
+            "type": "string",
+            "value": {
+                "value": null
+            },
+            "isStyleProp": false,
+            "stylePropName": ""
+        },
+        {
+            "id": "216da5e5-6a79-49f5-bd6f-c3d24eac6009",
+            "name": "inactiveColor",
+            "type": "string",
+            "value": {
+                "value": null
+            },
+            "isStyleProp": false,
+            "stylePropName": ""
+        }
+    ]
+}
